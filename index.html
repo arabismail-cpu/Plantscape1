@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BigChange Follow-Up: Plantscape</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* A light grey/blue */
+            color: #1a202c;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+            background-color: #ffffff;
+            border-radius: 1rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #e2e8f0;
+            margin-bottom: 1.5rem;
+        }
+        .header img {
+            height: 40px;
+        }
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #002060; /* BigChange blue */
+            border-left: 4px solid #FFD700; /* BigChange yellow */
+            padding-left: 0.75rem;
+        }
+        .sub-heading {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #002060;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        .feature-card {
+            background-color: #f7fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 0.75rem;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+        }
+        .feature-icon {
+            width: 50px;
+            height: 50px;
+            color: #002060;
+            margin-bottom: 0.75rem;
+        }
+        .button {
+            display: inline-block;
+            background-color: #FFD700;
+            color: #002060;
+            font-weight: 700;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            text-decoration: none;
+            transition: background-color 0.2s ease;
+        }
+        .button:hover {
+            background-color: #f0c500;
+        }
+        .case-study-card {
+            background-color: #f7fafc;
+            border-left: 4px solid #002060;
+            border-radius: 0.5rem;
+            padding: 1.25rem;
+        }
+        .pricing-section {
+            background-color: #002060;
+            color: #ffffff;
+            padding: 2rem;
+            border-radius: 1rem;
+            margin-top: 2rem;
+        }
+        .pricing-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: #FFD700;
+        }
+        .pricing-text {
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+        .logo-small {
+            height: 30px;
+            width: auto;
+        }
+        .responsive-video-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            justify-content: center;
+        }
+        .responsive-video-container iframe {
+            width: 100%;
+            height: 100%;
+            aspect-ratio: 16 / 9;
+        }
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+        .pricing-card {
+            background-color: #f7fafc;
+            color: #002060;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+        }
+        .pricing-card-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #002060;
+            margin-bottom: 0.5rem;
+        }
+        .pricing-card-text {
+            font-size: 1rem;
+        }
+        @media (min-width: 640px) {
+            .pricing-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        @media (max-width: 640px) {
+            .container {
+                padding: 1rem;
+            }
+            .header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .header img {
+                height: 30px;
+            }
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+            .responsive-video-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-4 sm:p-8">
+    <div class="container">
+        <!-- Header with Logos -->
+        <div class="header">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqDoSEBsE_bYeKKhVLmxF3L54AQt7ADe2B7Q&s" alt="BigChange Logo" class="logo-small sm:logo-large">
+            <img src="https://norwichfirewood.co.uk/cdn/shop/files/logo_Hi_Res_3613x.jpg?v=1658239073" alt="Plantscape Logo" class="logo-small sm:logo-large" onerror="this.onerror=null;this.src='https://placehold.co/150x50/cccccc/333333?text=Plantscape+Logo'">
+        </div>
+
+        <!-- Document Title & Intro -->
+        <h1 class="text-3xl font-bold text-center mb-6 text-gray-800">Following Up Our Meeting</h1>
+        <p class="text-center text-gray-600 mb-8">
+            Thank you for your time today, Jenna. It was good to tie up the loose ends from our previous call. I've put together a summary of the key features we ran through today to help you and Rupert review our solution.
+        </p>
+        
+        <!-- Summary of Call -->
+        <div class="mb-8">
+            <h2 class="section-title">Summary of Call & Recording</h2>
+            <p class="mt-4 text-gray-700">
+                Today, we focused on the day-to-day use of the BigChange system, specifically around job scheduling, management, and reporting. We explored how the solution manages the entire lifecycle of a job, from initial creation and scheduling to invoicing and financial reporting. For a full recap, you can watch our meeting recording below.
+            </p>
+            <div class="flex justify-center my-8">
+                <iframe src="https://share.fireflies.ai/embed/meetings/01K2HK1G4D3D4CBKBBRHBBF0DN" width="100%" height="400" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <!-- Functionality Section -->
+        <div class="mb-8">
+            <h2 class="section-title">Functionality and Value</h2>
+            <p class="mt-4 text-gray-700">
+                During our demonstration, we covered several key features designed to give you full visibility and control.
+            </p>
+            <div class="feature-grid">
+                <!-- Schedule Management -->
+                <div class="feature-card">
+                    <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11zM7 11h2v2H7zm4 0h2v2h-2zm4 0h2v2h-2zm-8 4h2v2H7zm4 0h2v2h-2zm4 0h2v2h-2z"/></svg>
+                    <span class="font-semibold text-sm">Schedule Management</span>
+                    <p class="text-xs text-gray-500 mt-2">Provides a live, colour-coded calendar with daily, weekly, and monthly views. Easily filter jobs and manage team diaries with simple drag-and-drop functionality.</p>
+                </div>
+                <!-- Job Creation & Allocation -->
+                <div class="feature-card">
+                    <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm5 11h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg>
+                    <span class="font-semibold text-sm">Job Creation & Allocation</span>
+                    <p class="text-xs text-gray-500 mt-2">Create new jobs quickly or from existing quotes. The system automatically finds the nearest available resource, making allocation seamless.</p>
+                </div>
+                <!-- Quote-to-Invoice Automation -->
+                <div class="feature-card">
+                    <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M17 19H7c-1.1 0-2 .9-2 2s.9 2 2 2h10c1.1 0 2-.9 2-2s-.9-2-2-2z"/><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/><path d="M12 6l-6 6h4v4h4v-4h4z"/></svg>
+                    <span class="font-semibold text-sm">Quote-to-Invoice Automation</span>
+                    <p class="text-xs text-gray-500 mt-2">Build a chain of events from an initial survey to a quotation, then to a job and final invoice, all linked in one clean folder. This eliminates double-entry and manual processes.</p>
+                </div>
+                <!-- Customisable Worksheets & Forms -->
+                <div class="feature-card">
+                    <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg>
+                    <span class="font-semibold text-sm">Customisable Worksheets & Forms</span>
+                    <p class="text-xs text-gray-500 mt-2">Tailor job sheets to include specific questions, get signatures, and take pictures with automatic time and location stamps. Perfect for site inspections and reporting.</p>
+                </div>
+                <!-- Real-time Reporting & Analytics -->
+                <div class="feature-card">
+                    <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+                    <span class="font-semibold text-sm">Real-time Reporting & Analytics</span>
+                    <p class="text-xs text-gray-500 mt-2">Generate detailed job cards and reports instantly upon job completion. Track on-site time, distance travelled, and financial metrics live from the office.</p>
+                </div>
+                <!-- Integration with Sage -->
+                <div class="feature-card">
+                    <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M17.65 6.35C16.2 4.9 14.21 4 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08c-.82 2.33-3.04 4-5.65 4-3.31 0-6-2.69-6-6s2.69-6 6-6c1.01 0 1.96.26 2.8.71l-1.41 1.41L12 11h7V4l-1.41 1.41z"/></svg>
+                    <span class="font-semibold text-sm">Integration with Sage</span>
+                    <p class="text-xs text-gray-500 mt-2">Eliminate duplicate data entry with our seamless Sage integration. Invoices raised in BigChange automatically appear in Sage and are updated when paid.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- UK-Based Customer Support & Events -->
+        <div class="mb-8">
+            <h2 class="section-title">UK-Based Customer Support & Events</h2>
+            <p class="mt-4 text-gray-700">
+                As we discussed, one of the most important aspects of our partnership is the support you receive. Our dedicated support team is based in Leeds and is always available to help. In addition to phone support and our "BigChange University" resources, we also host regular in-person events to help our customers get the most out of the system.
+            </p>
+            <div class="responsive-video-container mt-4">
+                <iframe src="https://www.youtube.com/embed/k5fWziwuXrI?si=6kOVhpL9VNy9Rk64" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/tXg1BLxXBgg?si=6sQrQ_RU99uBIjWR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/yMf1aUKsZqs?si=ArzHuagKKdOH9wZC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/VCjylEE96S0?si=QbcSTmzP6IHGpHUi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <!-- Case Study Section -->
+        <div class="mb-8">
+            <h2 class="section-title">Case Studies</h2>
+            <div class="case-study-card mt-4 mb-4">
+                <h3 class="font-semibold text-lg text-gray-800">Envirocare: Transforming Grounds Maintenance</h3>
+                <p class="text-sm text-gray-700 mt-2">
+                    Envirocare, a grounds maintenance company, replaced four different admin systems with one complete BigChange solution. By doing so, they've streamlined their nationwide commercial operation, boosting customer service and reducing admin time for quotations, invoicing, and queries.
+                </p>
+                <a href="https://www.bigchange.com/success-stories/envirocare-transforms-ground-maintenance-services-with-bigchange-tech" target="_blank" class="mt-4 text-blue-600 hover:text-blue-800 text-sm font-medium block">Read the full case study here.</a>
+            </div>
+            <div class="case-study-card mt-4">
+                <h3 class="font-semibold text-lg text-gray-800">Greenskape: Driving Expansion</h3>
+                <p class="text-sm text-gray-700 mt-2">
+                    Specialist grounds maintenance company Greenskape is using BigChange to support its ambitious plans to triple its business. The company has secured new contracts and is expanding into new geographical areas, using the platform to improve operational efficiencies and offer real-time digital customer reporting, which has won them new business.
+                </p>
+                <a href="https://www.bigchange.com/success-stories/bigchange-drives-expansion-at-grounds-maintenance-company-greenskape?_gl=1*725iok*_up*MQ..*_ga*MTEzNDA4MjkxOC4xNzU1MjYyNDE4*_ga_YXFLE0CZ5W*czE3NTUyNjI0MTUkbzEkZzAkdDE3NTUyNjI0MTUkajYwJGwwJGg4NTk3MDkyNjQ." target="_blank" class="mt-4 text-blue-600 hover:text-blue-800 text-sm font-medium block">Read the full case study here.</a>
+            </div>
+        </div>
+
+        <!-- Pricing Section -->
+        <div class="pricing-section">
+            <h2 class="pricing-title">Pricing & Cost Savings</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3 class="pricing-card-title">Fixed Fee</h3>
+                    <p class="text-3xl font-bold mb-2">£200<span class="text-sm font-normal">/month</span></p>
+                    <p class="pricing-card-text">This is a standing charge that covers your initial setup, onboarding, full support, and the Sage integration.</p>
+                </div>
+                <div class="pricing-card">
+                    <h3 class="pricing-card-title">Per User Fee</h3>
+                    <p class="text-3xl font-bold mb-2">£79<span class="text-sm font-normal">/month</span></p>
+                    <p class="pricing-card-text">This is a fixed price per user, for both office-based and mobile team members. We can finalise this based on your team size.</p>
+                </div>
+            </div>
+            <p class="text-gray-200 mt-4 text-sm">We can explore a deferred payment plan to ensure you're not double-paying for systems during the transition.</p>
+            <a href="https://www.bigchange.com/savings-calculator" target="_blank" class="button mt-4">Calculate Your Potential Savings</a>
+        </div>
+
+        <!-- Next Steps -->
+        <div class="mt-8">
+            <h2 class="section-title">Next Steps</h2>
+            <ul class="list-disc list-inside mt-4 text-gray-700 space-y-2">
+                <li>You'll have a chance to review this document and share the recording with Rupert.</li>
+                <li>I'll give you a call mid-next week to follow up and answer any questions you both may have.</li>
+                <li>We can then discuss and plan next steps.</li>
+            </ul>
+        </div>
+        
+        <!-- Contact Details -->
+        <div class="mt-8 pt-4 border-t border-gray-300">
+            <h2 class="section-title">Your Contact</h2>
+            <p class="mt-4 text-gray-700">
+                Please feel free to reach out with any questions you may have.
+            </p>
+            <p class="mt-2 font-medium">
+                Email: <a href="mailto:arab.ismail@bigchange.com" class="text-blue-600 hover:underline">arab.ismail@bigchange.com</a>
+            </p>
+            <p class="mt-2 font-medium">
+                Mobile: <a href="tel:+447495560046" class="text-blue-600 hover:underline">07495 560046</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
